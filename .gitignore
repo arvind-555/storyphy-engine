@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+generated_images/
+generated_books/
+.env
+*.pyc
